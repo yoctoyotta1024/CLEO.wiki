@@ -1,2 +1,3 @@
 You found the CLEO wiki!
-check it out here: <https://yoctoyotta1024.github.io/CLEO/>
+
+Check it out here: <https://yoctoyotta1024.github.io/CLEO/>.
